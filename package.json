@@ -1,0 +1,24 @@
+{
+  "name": "teste-pier-gabriel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielmocelin1/teste-pier-gabriel.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gabrielmocelin1/teste-pier-gabriel/issues"
+  },
+  "homepage": "https://github.com/gabrielmocelin1/teste-pier-gabriel#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
