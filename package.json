@@ -2,11 +2,13 @@
   "name": "teste-pier-gabriel",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "dist/main.js",
   "scripts": {
-    "build": "tsc",
-    "check": "tsc --noEmit",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/main.js",
+    "start:dev": "nest start --watch",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "test": "jest"
   },
   "repository": {
     "type": "git",
@@ -19,6 +21,20 @@
   },
   "homepage": "https://github.com/gabrielmocelin1/teste-pier-gabriel#readme",
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "@nestjs/cli": "^11.0.24",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.2.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.12",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.29",
+    "@nestjs/core": "^11.1.29",
+    "@nestjs/platform-express": "^11.1.29",
+    "@nestjs/swagger": "^11.4.7",
+    "@scalar/nestjs-api-reference": "^1.2.14",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
   }
 }
